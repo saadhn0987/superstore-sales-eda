@@ -15,7 +15,7 @@ st.markdown(
     "Use the sidebar filters to explore the data.")
 
 # Load, clean, and filter data
-df = load_and_clean_data("data/train.csv")
+df = load_and_clean_data("train.csv")
 filtered_df = apply_sidebar_filters(df)
 
 # KPI Cards
